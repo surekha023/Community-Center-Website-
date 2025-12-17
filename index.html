@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud Community Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Cloud Community</h2>
+    <ul>
+        <li><a href="#welcome">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="overlay">
+        <h1>Cloud Community Center</h1>
+        <p>Creating Connections, Celebrating Community</p>
+    </div>
+</header>
+
+<!-- WELCOME -->
+<section id="welcome" class="welcome">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+    <div>
+        <h2>Welcome to our Community Hub!</h2>
+        <p>
+            We believe in the power of togetherness and the strength of our community.
+            Discover, engage and be a part of our vibrant community.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES (Loaded using JavaScript) -->
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <div id="serviceContainer" class="service-container"></div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe" onclick="openImage(this)">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786"  onclick="openImage(this)">
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba">
+    
+
+    <div>
+        <h2>Contact Us</h2>
+
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Your Name"><br><br>
+            <input type="email" id="email" placeholder="Your Email"><br><br>
+            <textarea id="message" placeholder="Your Message"></textarea><br><br>
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="formMsg"></p>
+    </div>
+</section>
+
+<!-- IMAGE POPUP -->
+<div id="popup">
+    <span onclick="closeImage()">×</span>
+    <img id="popupImg">
+</div>
+
+<footer>
+    <p>© 2025 Cloud Community Center</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
